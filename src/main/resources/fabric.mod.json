@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "donutamp",
+  "version": "${version}",
+  "name": "Donut AMP 3.0",
+  "description": "Incoming payment alerts and balance-tier cutscenes for Donut SMP.",
+  "authors": ["Donut AMP"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.donutamp.client.DonutAmpClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
